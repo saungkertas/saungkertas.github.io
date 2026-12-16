@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" font-family="Helvetica,Arial,sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1200" height="520" fill="#f8fafc"/>
+<text x="600" y="50" font-size="28" font-weight="bold" text-anchor="middle" fill="#0f172a">Scenario 1: Static Portfolio (GitHub Pages + Cloudflare DNS)</text>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="220" y1="230" x2="300" y2="230"/><line x1="560" y1="230" x2="640" y2="230"/><line x1="940" y1="230" x2="900" y2="230"/></g>
+<rect x="40" y="170" width="180" height="120" rx="14" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="130" y="225" font-size="20" text-anchor="middle" font-weight="bold">Visitor</text>
+<text x="130" y="252" font-size="14" text-anchor="middle">yourname.com</text>
+<rect x="300" y="150" width="260" height="160" rx="14" fill="#fed7aa" stroke="#f38020" stroke-width="3"/>
+<text x="430" y="190" font-size="20" text-anchor="middle" font-weight="bold" fill="#c2410c">Cloudflare (Orange Cloud)</text>
+<text x="430" y="222" font-size="15" text-anchor="middle">DNS + CNAME record</text>
+<text x="430" y="248" font-size="15" text-anchor="middle">SSL/TLS: Full (Strict)</text>
+<text x="430" y="274" font-size="15" text-anchor="middle">CDN cache + Block AI bots</text>
+<rect x="640" y="170" width="260" height="120" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="770" y="225" font-size="20" text-anchor="middle" font-weight="bold">GitHub Pages</text>
+<text x="770" y="252" font-size="14" text-anchor="middle">username.github.io</text>
+<rect x="940" y="170" width="220" height="120" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="1050" y="225" font-size="20" text-anchor="middle" font-weight="bold">GitHub Repo</text>
+<text x="1050" y="252" font-size="14" text-anchor="middle">HTML / React build</text>
+<text x="600" y="400" font-size="18" text-anchor="middle" fill="#334155">DNS: CNAME  @ / www  to  username.github.io</text>
+<text x="600" y="435" font-size="16" text-anchor="middle" fill="#64748b">Cost: $0/month + domain | No server | Free HTTPS</text>
+</svg>

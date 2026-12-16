@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" font-family="Helvetica,Arial,sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1200" height="700" fill="#f8fafc"/>
+<text x="600" y="48" font-size="28" font-weight="bold" text-anchor="middle" fill="#0f172a">Scenario 3: Complete Portfolio Architecture ($0/month)</text>
+<rect x="40" y="290" width="170" height="100" rx="14" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="125" y="335" font-size="20" text-anchor="middle" font-weight="bold">Visitors</text><text x="125" y="360" font-size="13" text-anchor="middle">yourname.com</text>
+<rect x="300" y="100" width="340" height="500" rx="18" fill="#fff7ed" stroke="#f38020" stroke-width="3"/>
+<text x="470" y="135" font-size="22" text-anchor="middle" font-weight="bold" fill="#c2410c">Cloudflare</text>
+<rect x="325" y="160" width="290" height="60" rx="10" fill="#fed7aa"/><text x="470" y="197" font-size="15" text-anchor="middle">Registrar + DNS</text>
+<rect x="325" y="240" width="290" height="60" rx="10" fill="#fed7aa"/><text x="470" y="277" font-size="15" text-anchor="middle">SSL Full (Strict) + CDN</text>
+<rect x="325" y="320" width="290" height="60" rx="10" fill="#fed7aa"/><text x="470" y="357" font-size="15" text-anchor="middle">Anti-AI Bots + Under Attack Mode</text>
+<rect x="325" y="400" width="290" height="60" rx="10" fill="#fed7aa"/><text x="470" y="437" font-size="15" text-anchor="middle">Tunnel (demo. / api. subdomains)</text>
+<rect x="325" y="480" width="290" height="60" rx="10" fill="#fed7aa"/><text x="470" y="517" font-size="15" text-anchor="middle">Zero Trust Access (email OTP)</text>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="210" y1="340" x2="300" y2="340"/>
+<line x1="640" y1="190" x2="760" y2="190"/>
+<line x1="640" y1="430" x2="760" y2="330"/>
+<line x1="640" y1="510" x2="760" y2="510"/></g>
+<rect x="760" y="140" width="400" height="100" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="960" y="185" font-size="19" text-anchor="middle" font-weight="bold">yourname.com → GitHub Pages</text><text x="960" y="212" font-size="14" text-anchor="middle">Bio, resume, projects (static)</text>
+<rect x="760" y="280" width="400" height="100" rx="14" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="960" y="325" font-size="19" text-anchor="middle" font-weight="bold">demo.yourname.com → Local App</text><text x="960" y="352" font-size="14" text-anchor="middle">cloudflared on your PC / Pi</text>
+<rect x="760" y="460" width="400" height="100" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="960" y="505" font-size="19" text-anchor="middle" font-weight="bold">admin.yourname.com (private)</text><text x="960" y="532" font-size="14" text-anchor="middle">Only your email can log in</text>
+<text x="600" y="660" font-size="16" text-anchor="middle" fill="#64748b">Start with the static site, then add tunnel demos, then private admin access.</text>
+</svg>
